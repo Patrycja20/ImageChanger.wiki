@@ -29,4 +29,4 @@ Teraz możemy użyć je w kodzie, w taki sposób: (metoda render)
 <FontAwesomeIcon icon="minus"/>
 ```
 
-Same ikonki można znaleźć tutaj: https://fontawesome.com/icons?d=gallery&m=free
+Listę dostępnych ikonek można znaleźć tutaj: https://fontawesome.com/icons?d=gallery&m=free
