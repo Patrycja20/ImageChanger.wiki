@@ -1,0 +1,1 @@
+Linia się rysuje, gdy myszka została naciśnięta, a następnie przesunięta po canvasie. Każde przesunięcie jest od razu nakaładane jako króciutka linia
