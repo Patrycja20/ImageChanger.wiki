@@ -48,7 +48,7 @@ Drugi etap to ruch myszy nad _canvasem_. Rysowanie mazakiem jest najprostszą cz
 
 Rysowanie kształtów jest trochę bardziej skomplikowane. Na ich potrzeby został stworzony drugi canvas, który znajduje się nad tym pierwszym. Drugi canvas jest całkowicie przezroczysty (wartość każdego piksela jest ustawiona na null). Gdy rysujemy kształt, przy każdej zmianie pozycji myszki, drugi canvas jest czyszczony i kształt rysowany jest od nowa. Po skończeniu (puszczeniu LPM) zawartość drugiego _canvasa_ jest nakładana na pierwszy (ten właściwy). Dzięki temu, że drugi canvas jest przezroczysty, nakładany jest tylko narysowany przez nas kształt. 
 
-Algorytmy rysowania kształtów można znaleźć w pliku `drawingHelpers.js`. Za każdy kształt odpowiada inna metoda. Za wywołanie odpowiedniej metody odpowiada `switch`.
+Algorytmy rysowania kształtów można znaleźć w pliku `drawingHelpers.js`. Rysowanie każdego kształtu jest w odpowiedniej metodzie, a za wywołanie odpowiedniej odpowiada `switch`.
 
 _Reduxowe_ akcje znajdziemy w pliku `src/actions/index.js`. Stałe oraz `reducer` obsługujący te akcje znajdziemy w pliku `src/reducers/drawingReducer.js`
 
