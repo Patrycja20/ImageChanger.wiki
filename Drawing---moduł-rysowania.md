@@ -42,7 +42,7 @@ Wyjaśnienia mogą wymagać dwa ostatnie rekordy. `canvasRef` przetrzymuje refer
 
 Ostatnim komponentem (i najważniejszym) jest `DrawingCanvas`. To on wyświetla _canvas_ i przetwarza akcje myszki na odpowiednie kształty. Podczas montowania komponentu obliczane i ustawiane są marginesy (_paddings_), canvas jest wypełniany białym kolorem, ustawiane są domyślne wartości malowania (kolor, grubość kreski), oraz ustawiana jest referencja do canvasa w modelu. Informacje o kolorze, grubości i narzędziu są ustawiane za każdym razem, gdy zmieni się model.
 
-Samo rysowanie składa się z trzech etapów - kliknięcie, trzymanie oraz puszczenie lewego przycisku myszy. Na kliknięcie obliczana jest aktualna (relatywna) pozycja myszy nad _canvasem_. Informacja ta jest zapisywana do stanu komponentu. Zmienia się też flaga `mouseDown` na `true`. Na _canvasie_ przenosimy punkt początkowy ścieżki do współrzędnych kliknięcia i rozpoczynamy rysowanie nowej ścieżki.
+Samo rysowanie składa się z trzech etapów - kliknięcie, trzymanie oraz puszczenie lewego przycisku myszy. Na kliknięcie obliczana jest aktualna (relatywna) pozycja myszy nad _canvasem_. Informacja ta jest zapisywana do stanu komponentu. Zmienia się też flaga `mouseDown` na `true`. Na _canvasie_ przenosimy punkt początkowy ścieżki (_path_) do współrzędnych kliknięcia i rozpoczynamy rysowanie nowej ścieżki.
 
 Drugi etap to ruch myszy nad _canvasem_. Rysowanie mazakiem jest najprostszą czynnością. Przy każdej zmianie odczytujemy aktualną pozycję myszy, oraz rysujemy linię do tego miejsca (dokładając ją do poprzedniej pozycji kursora). Trzeci etap to akcja puszczenia LPM. Wówczas zmieniamy flagę `mouseDown` na `false` i zaprzestajemy rysowanie.
 
