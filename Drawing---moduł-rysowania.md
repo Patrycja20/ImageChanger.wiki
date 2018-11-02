@@ -1,11 +1,11 @@
 ## Drawing
 Ostatnim modułem w aplikacji jest moduł rysowania (drawing). Całość zbudowana jest w oparciu o _Canvas_ z HTML5, który znajduje się w centralnej części okna. Wielkość całego modułu to 650 linii kodu.
 
-[ obrazek 01]
+![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/drawing01.png)
 
 Na samej górze okna znajdziemy pasek z narzędziami:
 
-[obrazek 02]
+![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/drawing02.png)
 
 1. Kontrolka do wyboru grubości linii. Po prawej wyświetla się aktualnie wybrana wartość
 2. Wybór koloru.
@@ -19,7 +19,7 @@ Na samej górze okna znajdziemy pasek z narzędziami:
 
 Rysowanie odbywa się w sposób intuicyjny. Wybieramy grubość linii, kolor oraz narzędzie. Następnie, trzymając wciśnięty LPM, przesuwamy kursorem myszy po płótnie (canvasie).
 
-[ obrazek 03 ]
+![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/drawing03.png)
 
 
 ### Technikalia
