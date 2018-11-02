@@ -38,7 +38,7 @@ drawing: {
   isFill: false,
 },
 ```
-Wyjaśnienia mogą wymagać dwa ostatnie rekordy. `canvasRef` przetrzymuje referencję (odwołanie) do _canvasa_. Natomiast flaga `isFill` jest ustawiana w zależności od przycisku _nr 3_ (patrz obrazek nr 2). Sama referencja do _canvasa_ jest ustawiana w komponencie `DrawingCanvas`, dzięki czemu mamy dostęp do niego z każdego miejsca w module. Wykorzystuje to przycisk _Save as *.jpg_, który odwołuje się do _canvasa_ i przetwarza go na obraz JPG. Korzysta on z metody `canvasDownloadPopup()` z pliku `drawingHelpers.js`. To właśnie ta metoda zamienia _canvas_ na obrazek JPG i wyświetla okno pobierania pliku.
+Wyjaśnienia mogą wymagać dwa ostatnie rekordy. `canvasRef` przetrzymuje referencję (odwołanie) do _canvasa_. Natomiast flaga `isFill` jest ustawiana w zależności od przycisku _nr 3_ (patrz obrazek nr 2). Sama referencja do _canvasa_ jest ustawiana w komponencie `DrawingCanvas`, dzięki czemu mamy dostęp do niego z każdego miejsca w module. Wykorzystuje to przycisk _Save as *.jpg_, który odwołuje się do _canvasa_ i przetwarza go na obraz JPG oraz wyświetla okno pobierania pliku.
 
 Ostatnim komponentem (i najważniejszym) jest `DrawingCanvas`. To on wyświetla _canvas_ i przetwarza akcje myszki na odpowiednie kształty. Podczas montowania komponentu obliczane i ustawiane są marginesy (_paddings_), canvas jest wypełniany białym kolorem, ustawiane są domyślne wartości malowania (kolor, grubość kreski), oraz ustawiana jest referencja do canvasa w modelu. Informacje o kolorze, grubości i narzędziu są ustawiane za każdym razem, gdy zmieni się model.
 
