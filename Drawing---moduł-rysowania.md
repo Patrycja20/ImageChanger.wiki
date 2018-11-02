@@ -27,7 +27,7 @@ Moduł ten, tak jak i pozostałe w aplikacji, został oparty o komponenty Reacta
 
 Głównym plikiem jest komponent `Drawing`. Nie robi on w zasadzie nic ciekawego. Definiuje szkielet modułu i wyświetla dwa pozostałe komponenty: `DrawingButtons` oraz `DrawingCanvas`.
 
-Przyciski przybornika znajdują się w komponencie `DrawingButtons`. Informacje o wybranych parametrach są zapisane w _state_ aplikacji (via _Redux_). Domyślny stan znajdziemy w pliku `src/store.js`, a wygląda on tak:
+Przyciski przybornika znajdują się w komponencie `DrawingButtons`. Informacje o wybranych parametrach są zapisywane w _state_ aplikacji (via _Redux_). Domyślny stan znajdziemy w pliku `src/store.js`, a wygląda on tak:
 
 ```javascript
 drawing: {
@@ -38,8 +38,7 @@ drawing: {
   isFill: false,
 },
 ```
-Wyjaśnienia mogą wymagać dwa ostatnie rekordy. `canvasRef` przetrzymuje referencję (odwołanie) do _canvasa_. Natomiast flaga `isFill` jest ustawiana w zależności od przycisku _nr 3_ (patrz obrazek nr 2). Referencja do _canvasa_ jest ustawiana w komponencie `DrawingCanvas`. Dzięki temu mamy dostęp do niego z każdego miejsca w module. Wykorzystuje to przycisk _Save as *.jpg_, który odwołuje się do _canvasa_ i przetwarza go na obraz JPG. Komponent `DrawingButtons` korzysta z metody `canvasDownloadPopup()` z pliku `drawingHelpers.js`. To właśnie ta metoda zamienia _canvas_ na obrazek JPG i wyświetla okno pobierania pliku.
-
+Wyjaśnienia mogą wymagać dwa ostatnie rekordy. `canvasRef` przetrzymuje referencję (odwołanie) do _canvasa_. Natomiast flaga `isFill` jest ustawiana w zależności od przycisku _nr 3_ (patrz obrazek nr 2). Referencja do _canvasa_ jest ustawiana w komponencie `DrawingCanvas`. Dzięki temu mamy dostęp do niego z każdego miejsca w module. Wykorzystuje to przycisk _Save as *.jpg_, który odwołuje się do _canvasa_ i przetwarza go na obraz JPG. Korzysta on z metody `canvasDownloadPopup()` z pliku `drawingHelpers.js`. To właśnie ta metoda zamienia _canvas_ na obrazek JPG i wyświetla okno pobierania pliku.
 
 Każdy komponent posiada własne style css. Znajdują się one w plikach nazwanych tak samo, jak komponent do którego one należą (rzecz jasna, są z rozszerzeniem `*.css`).
 
