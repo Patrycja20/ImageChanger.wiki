@@ -38,7 +38,11 @@ drawing: {
   isFill: false,
 },
 ```
-Wyjaśnienia mogą wymagać dwa ostatnie rekordy. `canvasRef` przetrzymuje referencję (odwołanie) do _canvasa_. Natomiast flaga `isFill` jest ustawiana w zależności od przycisku _nr 3_ (patrz obrazek nr 2). Referencja do _canvasa_ jest ustawiana w komponencie `DrawingCanvas`. Dzięki temu mamy dostęp do niego z każdego miejsca w module. Wykorzystuje to przycisk _Save as *.jpg_, który odwołuje się do _canvasa_ i przetwarza go na obraz JPG. Korzysta on z metody `canvasDownloadPopup()` z pliku `drawingHelpers.js`. To właśnie ta metoda zamienia _canvas_ na obrazek JPG i wyświetla okno pobierania pliku.
+Wyjaśnienia mogą wymagać dwa ostatnie rekordy. `canvasRef` przetrzymuje referencję (odwołanie) do _canvasa_. Natomiast flaga `isFill` jest ustawiana w zależności od przycisku _nr 3_ (patrz obrazek nr 2). Sama referencja do _canvasa_ jest ustawiana w komponencie `DrawingCanvas`, dzięki czemu mamy dostęp do niego z każdego miejsca w module. Wykorzystuje to przycisk _Save as *.jpg_, który odwołuje się do _canvasa_ i przetwarza go na obraz JPG. Korzysta on z metody `canvasDownloadPopup()` z pliku `drawingHelpers.js`. To właśnie ta metoda zamienia _canvas_ na obrazek JPG i wyświetla okno pobierania pliku.
+
+Ostatnim komponentem (i najważniejszym) jest `DrawingCanvas`. To on wyświetla _canvas_ i przetwarza akcje myszki na odpowiednie kształty.
+
+_Reduxowe_ akcje znajdziemy w pliku `src/actions/index.js`. Stałe oraz `reducer` obsługujący te akcje znajdziemy w pliku `src/reducers/drawingReducer.js`
 
 Każdy komponent posiada własne style css. Znajdują się one w plikach nazwanych tak samo, jak komponent do którego one należą (rzecz jasna, są z rozszerzeniem `*.css`).
 
