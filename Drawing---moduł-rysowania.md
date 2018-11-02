@@ -1,10 +1,12 @@
 ## Drawing
-Ostatnim modułem w aplikacji jest moduł rysowania (drawing). Całość zbudowana jest w oparciu o _Canvas_ z HTML5, który znajduje się w centralnej części okna.
+Ostatnim modułem w aplikacji jest moduł rysowania (drawing). Całość zbudowana jest w oparciu o _Canvas_ z HTML5, który znajduje się w centralnej części okna. Wielkość całego modułu to 650 linii kodu.
 
 [ obrazek 01]
 
 Na samej górze okna znajdziemy pasek z narzędziami:
+
 [obrazek 02]
+
 1. Kontrolka do wyboru grubości linii. Po prawej wyświetla się aktualnie wybrana wartość
 2. Wybór koloru.
 3. Przełącznik trybu rysowania kształtów. Aktualnie będziemy rysować tylko kontury kształtów. Po zmianie trybu, kształty będą wypełniane kolorem.
@@ -20,7 +22,16 @@ Rysowanie odbywa się w sposób intuicyjny. Wybieramy grubość linii, kolor ora
 [ obrazek 03 ]
 
 
-Linia się rysuje, gdy myszka została naciśnięta, a następnie przesunięta po canvasie. Każde przesunięcie jest od razu nakaładane jako króciutka linia.
+### Technikalia
+Moduł ten, tak jak i pozostałe w aplikacji, został oparty o komponenty Reacta. Znajdziemy go w folderze `src/components/Drawing`. 
 
-Całość zajęło 650 linii kodu.
+Głównym plikiem jest komponent `Drawing`. Nie robi on w zasadzie nic ciekawego. Definiuje szkielet modułu i wyświetla dwa pozostałe komponenty: `DrawingButtons` oraz `DrawingCanvas`.
+
+Przyciski przybornika znajdują się w komponencie `DrawingButtons`. 
+
+Każdy komponent posiada własne style css. Znajdują się one w plikach nazwanych tak samo, jak komponent do którego one należą (rzecz jasna, są z rozszerzeniem `*.css`).
+
+
+
+
 
