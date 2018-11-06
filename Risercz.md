@@ -34,3 +34,5 @@ Funkcja musi być napisana w klasie `ChooseImage` (jako jedna z metod składowyc
 
     .... ... ..
 ```
+
+No i dzięki temu mamy zapisane wymiary w `state` komponentu. Możemy się do nich odwołać w metodzie `render()` przez `this.state.width` oraz `this.state.height`
