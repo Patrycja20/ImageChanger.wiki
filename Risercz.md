@@ -36,9 +36,9 @@ Funkcja musi być napisana w klasie `ChooseImage` (jako jedna z metod składowyc
 
     let reader = new FileReader();
     let file = e.target.files[0];
-    this.getImageSize(file);
+    this.getImageSize(file); // to tutej! to ta linijka z wywoalaniem
 
-    .... ... ..
+     // .... ... .. // dalsza czesc pliku
 ```
 
 No i dzięki temu mamy zapisane wymiary w `state` komponentu. Możemy się do nich odwołać w metodzie `render()` przez `this.state.width` oraz `this.state.height`. I właśnie w metodzie `render` powinniśmy dodać dodatkowy warunek oraz przekazać do komponentu `Canvas` propsy z wymiarami:
