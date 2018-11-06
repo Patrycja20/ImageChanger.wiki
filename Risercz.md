@@ -1,0 +1,36 @@
+# Risercze są tutaj!
+
+## Pobranie wymiarów wczytanego obrazka (moduł ChangeParameters)
+
+W komponencie `ChooseImage` można napisać poniższą funkcję. 
+
+```javascript
+
+  getImageSize = (file) => {
+    const url = URL.createObjectURL(file); // odczytanie adresu obrazka
+    const image = new Image();  // stworzenie pustego obiektu obrazka (przypisanie wlasciwego obrazka nizej)
+
+    image.onload = () => { // na zaladowanie obrazka odczytujemy jego wymiary
+      const { width, height } = image; // odczytanie wymiarów
+      this.setState({ // tutaj można zrobić zapisywanie tego do state komponentu
+        width: width,
+        height: height
+      });
+    };
+
+    image.src = url; // przypisanie adresu obrazka do obiektu obrazka
+  };
+```
+
+Funkcja musi być napisana w klasie `ChooseImage` (jako jedna z metod składowych). Następnie w metodzie `_handleImageChange()` możemy wywołać ją, tak jak poniżej:
+
+```javascript
+  _handleImageChange(e) {
+    e.preventDefault();
+
+    let reader = new FileReader();
+    let file = e.target.files[0];
+    this.getImageSize(file);
+
+    .... ... ..
+```
