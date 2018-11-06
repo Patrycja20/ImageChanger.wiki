@@ -35,4 +35,15 @@ Funkcja musi być napisana w klasie `ChooseImage` (jako jedna z metod składowyc
     .... ... ..
 ```
 
-No i dzięki temu mamy zapisane wymiary w `state` komponentu. Możemy się do nich odwołać w metodzie `render()` przez `this.state.width` oraz `this.state.height`
+No i dzięki temu mamy zapisane wymiary w `state` komponentu. Możemy się do nich odwołać w metodzie `render()` przez `this.state.width` oraz `this.state.height`. I właśnie w metodzie `render` powinniśmy dodać dodatkowy warunek oraz przekazać do komponentu `Canvas` propsy z wymiarami:
+
+```javascript 
+// metoda render(), komponent ChooseImage
+ if (imageViewUrl && this.state.width > 0) {
+      $imageView = (<Canvas width={this.state.width} height={this.state.height} name={imageViewUrl}/>);
+    }
+``` 
+(został dodany drugi warunek, `this.state.width > 0`)
+
+
+
