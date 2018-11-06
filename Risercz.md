@@ -7,6 +7,12 @@ W komponencie `ChooseImage` można napisać poniższą funkcję.
 ```javascript
 
   getImageSize = (file) => {
+
+    this.setState({ // ustawiamy domyślne wartości w state
+      width: null,
+      height: null
+    });
+    
     const url = URL.createObjectURL(file); // odczytanie adresu obrazka
     const image = new Image();  // stworzenie pustego obiektu obrazka (przypisanie wlasciwego obrazka nizej)
 
