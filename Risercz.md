@@ -51,5 +51,56 @@ No i dzięki temu mamy zapisane wymiary w `state` komponentu. Możemy się do ni
 ``` 
 (został dodany drugi warunek, `this.state.width > 0`)
 
+______
+## Efekty do obliczania na canvasie
+
+
+### Gotowe przykłady na Canvasie w JS
+
+https://www.html5rocks.com/en/tutorials/canvas/imagefilters/
+
+Manipulacje typu: odczytywanie koloru pixela, antyaliasing, odwracanie kolorów: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas
+
+Canvas filter - prawie jak filter w css: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/filter
+
+
+### Skala szarości:
+
+Kilka różnych algorytmów do skali szarości: http://www.tannerhelland.com/3643/grayscale-image-algorithm-vb6/
+
+
+### Kontrast: 
+
+https://stackoverflow.com/questions/13939520/formula-for-adjusting-brightness-contrast-on-canvas
+
+gotowe obliczenie do kontrastu:
+https://stackoverflow.com/questions/2976274/adjust-bitmap-image-brightness-contrast-using-c
+
+https://www.dfstudios.co.uk/articles/programming/image-programming-algorithms/image-processing-algorithms-part-5-contrast-adjustment/
+
+http://thecryptmag.com/Online/56/imgproc_5.html
+
+
+### Jasność:
+Do kazdej skladowej dodajemy po prostu odpowiednia wartosc. (+100, itp)
+
+
+
+### Saturacja (saturation):
+http://alienryderflex.com/saturation.html
+
+
+### Dodatkowe info
+Warto  stworzyc mala funkcje, ktora bedzie pilnowac, by skladowa nie wyszla poza zakres [0, 255]
+
+```javascript
+	function truncate(value)
+	{
+		if(value < 0) return 0;
+		if(value > 255) return 255;
+
+		return value;
+	}
+```
 
 
