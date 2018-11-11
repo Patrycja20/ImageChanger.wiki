@@ -63,6 +63,7 @@ Manipulacje typu: odczytywanie koloru pixela, antyaliasing, odwracanie kolorów:
 
 Canvas filter - prawie jak filter w css: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/filter
 
+Na canvas także można nakładać np. efekt winiety: http://jsfiddle.net/W8Ywp/681/
 
 ### Skala szarości:
 
