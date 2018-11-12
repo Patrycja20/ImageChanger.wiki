@@ -10,6 +10,8 @@
     * [x] ~~Efekt winiety zamiast Sharpness (zmienić nazwę i zrobić efekt winiety) - http://jsfiddle.net/W8Ywp/682/ [PAT]~~
     * [ ] Przyciemniane (nie rozjaśniane) przyciski wstecz
     * [ ] Przy małych obrazkach canvas ma być ładny [PAT]
+    * [ ] Ładowanie obrazka [KKM]
+
 * Komponent Filters
     * [ ] Nazwa filtra na górnym pasku [PAT]
     * [ ] Wczytanie obrazka na Canvas [KKM]
