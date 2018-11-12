@@ -1,5 +1,20 @@
-Welcome to the ImageChanger wiki!
-0
+## Do zrobienia
+* Komponent ChangeParameters
+    * [ ] Przycisk Reset do resetowania sliderów, inputów, wszystkiego
+    * [ ] Gdy wczytujemy nowy obrazek, trzeba zrobić reset suwków
+    * [ ] Na dwukrotne kliknięcie nazwy efektu (np 'saturation'), ma się wrócić domyślna wartość (0, itp)
+    * [ ] Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty
+    * [ ] Zablokowanie przycisków do momentu, gdy nie ma wczytanego obrazka (inputów, sliderów).
+
+
+
+
+_________
+
+_________
+
+_________
+
 
 Przesuwajka: https://codepen.io/ElJefe/pen/XJdpEP
 
