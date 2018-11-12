@@ -3,7 +3,7 @@
     * [x] ~~Przycisk Reset do resetowania sliderów, inputów, wszystkiego [PAT]~~
     * [x] ~~Na dwukrotne kliknięcie nazwy efektu (np 'saturation'), ma się wrócić domyślna wartość (0, itp) [PAT]~~
     * [x] ~~Gdy wczytujemy nowy obrazek, trzeba zrobić reset suwków [PAT]~~
-    * [ ] Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty
+    * [x] ~~Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty [KKM]~~
     * [x] ~~Zablokowanie przycisków do momentu, gdy nie ma wczytanego obrazka (inputów, sliderów). [PAT]~~
     * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas 
     * [x] ~~Odwracanie kolorów (inversion) - link ten sam co wyzej [PPM]~~
