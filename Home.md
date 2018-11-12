@@ -6,10 +6,10 @@
     * [ ] Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty
     * [x] ~~Zablokowanie przycisków do momentu, gdy nie ma wczytanego obrazka (inputów, sliderów). [PAT]~~
     * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas 
-    * [ ] Odwracanie kolorów (inversion) - link ten sam co wyzej
+    * [ ] Odwracanie kolorów (inversion) - link ten sam co wyzej [PPM]
     * [x] ~~Efekt winiety zamiast Sharpness (zmienić nazwę i zrobić efekt winiety) - http://jsfiddle.net/W8Ywp/682/ [PAT]~~
-    * [ ] Przyciemniane (nie rozjaśniane) przyciski wstecz
-    * [ ] Przy małych obrazkach canvas ma być ładny [PAT]
+    * [x] ~~Przyciemniane (nie rozjaśniane) przyciski wstecz~~
+    * [ ] Przy małych obrazkach canvas ma być ładny [KKM]
     * [ ] Ładowanie obrazka [KKM]
 
 * Komponent Filters
