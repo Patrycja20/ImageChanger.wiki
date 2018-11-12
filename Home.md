@@ -5,7 +5,14 @@
     * [ ] Na dwukrotne kliknięcie nazwy efektu (np 'saturation'), ma się wrócić domyślna wartość (0, itp)
     * [ ] Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty
     * [ ] Zablokowanie przycisków do momentu, gdy nie ma wczytanego obrazka (inputów, sliderów).
-
+    * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas
+    * [ ] Odwracanie kolorów (inversion) - link ten sam co wyzej
+    * [ ] Efekt winiety zamiast Sharpness (zmienić nazwę i zrobić efekt winiety) - http://jsfiddle.net/W8Ywp/682/
+    * [ ] Przyciemniane (nie rozjaśniane) przyciski wstecz
+* Komponent Filters
+    * [ ] Pobieranie obrazka z nałożonymi filtrami
+    * [ ] Nazwa filtra na górnym pasku
+    * [ ] Podgląd obrazka ma się wyświetlać domyślnie tak, by się mieścił na ekranie. Ale po kliknięciu na przycisk, ma się wyświetlić 1:1. Powtórne kliknięcie na przycisk z powrotem wyświetla obrazek mieszczący się na ekranie
 
 
 
