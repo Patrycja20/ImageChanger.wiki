@@ -1,7 +1,7 @@
 ## Do zrobienia
 * Komponent ChangeParameters
     * [ ] Przycisk Reset do resetowania sliderów, inputów, wszystkiego [PAT]
-    * [ ] Na dwukrotne kliknięcie nazwy efektu (np 'saturation'), ma się wrócić domyślna wartość (0, itp) [PAT]
+    * [x] Na dwukrotne kliknięcie nazwy efektu (np 'saturation'), ma się wrócić domyślna wartość (0, itp) [PAT]
     * [ ] Gdy wczytujemy nowy obrazek, trzeba zrobić reset suwków [KKM]
     * [ ] Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty
     * [ ] Zablokowanie przycisków do momentu, gdy nie ma wczytanego obrazka (inputów, sliderów). [KKM]
