@@ -13,10 +13,10 @@
     * [ ] Ładowanie obrazka [KKM]
 
 * Komponent Filters
-    * [x] Nazwa filtra na górnym pasku [KKM]
-    * [x] Wczytanie obrazka na Canvas [KKM]
-    * [x] Podgląd obrazka ma się wyświetlać domyślnie tak, by się mieścił na ekranie. [KKM]
-    * [x] Pobieranie obrazka z nałożonymi filtrami [KKM]
+    * [x] ~~Nazwa filtra na górnym pasku [KKM]~~
+    * [x] ~~Wczytanie obrazka na Canvas [KKM]~~
+    * [x] ~~Podgląd obrazka ma się wyświetlać domyślnie tak, by się mieścił na ekranie. [KKM]~~
+    * [x] ~~Pobieranie obrazka z nałożonymi filtrami [KKM]~~
     * [ ] W widoku pełnego podglądu obrazka, po kliknięciu kliknięciu na przycisk, obrazek ma się wyświetlić 1:1. Powtórne kliknięcie na przycisk z powrotem wyświetla obrazek mieszczący się na ekranie
 
 
