@@ -11,6 +11,7 @@
     * [x] ~~Przyciemniane (nie rozjaśniane) przyciski wstecz~~
     * [ ] Przy małych obrazkach canvas ma być ładny [KKM]
     * [ ] Ładowanie obrazka [KKM]
+    * [ ] Przycisk 'Save as *. jpg'
 
 * Komponent Filters
     * [x] ~~Nazwa filtra na górnym pasku [KKM]~~
