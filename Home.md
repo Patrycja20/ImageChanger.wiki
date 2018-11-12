@@ -9,6 +9,7 @@
     * [ ] Odwracanie kolorów (inversion) - link ten sam co wyzej
     * [ ] Efekt winiety zamiast Sharpness (zmienić nazwę i zrobić efekt winiety) - http://jsfiddle.net/W8Ywp/682/
     * [ ] Przyciemniane (nie rozjaśniane) przyciski wstecz
+    * [ ] Przy małych obrazkach canvas ma być ładny
 * Komponent Filters
     * [ ] Nazwa filtra na górnym pasku [PAT]
     * [ ] Wczytanie obrazka na Canvas [KKM]
