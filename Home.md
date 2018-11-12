@@ -12,6 +12,7 @@
     * [ ] Przy małych obrazkach canvas ma być ładny [KKM]
     * [ ] Ładowanie obrazka [KKM]
     * [ ] Przycisk 'Save as *. jpg'
+    * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
 
 * Komponent Filters
     * [x] ~~Nazwa filtra na górnym pasku [KKM]~~
