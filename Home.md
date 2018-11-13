@@ -14,6 +14,28 @@
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
     * [ ] Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu) [KKM]
     * [ ] 3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]
+    * [ ] Dodać `this.props.setIsLoaded(false);` do funkcji 
+
+```javascript
+_handleImageChange(e) {
+    e.preventDefault();
+    **this.props.setIsLoaded(false);**
+    let reader = new FileReader();
+    let file = e.target.files[0];
+    this.getImageSize(file);
+    this.props.resetParameters();
+    
+    reader.onloadend = () => {
+      this.props.setIsLoaded(true);
+      this.setState({
+        file: file,
+        imageViewUrl: reader.result
+      });
+    }
+    reader.readAsDataURL(file);
+  }
+```
+
 * Komponent Filters
     * [x] ~~Nazwa filtra na górnym pasku [KKM]~~
     * [x] ~~Wczytanie obrazka na Canvas [KKM]~~
