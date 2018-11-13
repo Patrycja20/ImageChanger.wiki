@@ -5,16 +5,15 @@
     * [x] ~~Gdy wczytujemy nowy obrazek, trzeba zrobić reset suwków [PAT]~~
     * [x] ~~Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty [KKM]~~
     * [x] ~~Zablokowanie przycisków do momentu, gdy nie ma wczytanego obrazka (inputów, sliderów). [PAT]~~
-    * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas 
+    * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas [PPM]
     * [x] ~~Odwracanie kolorów (inversion) - link ten sam co wyzej [PPM]~~
     * [x] ~~Efekt winiety zamiast Sharpness (zmienić nazwę i zrobić efekt winiety) - http://jsfiddle.net/W8Ywp/682/ [PAT]~~
     * [x] ~~Przyciemniane (nie rozjaśniane) przyciski wstecz~~
     * [ ] Przy małych obrazkach canvas ma być ładny [KKM]
-    * [ ] Ładowanie obrazka [KKM]
     * [ ] Przycisk 'Save as *. jpg'
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
-    * [ ] Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu)
-
+    * [ ] Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu) [KKM]
+    * [ ] 3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]
 * Komponent Filters
     * [x] ~~Nazwa filtra na górnym pasku [KKM]~~
     * [x] ~~Wczytanie obrazka na Canvas [KKM]~~
