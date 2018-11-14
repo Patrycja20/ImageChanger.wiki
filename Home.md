@@ -1,14 +1,8 @@
 ## Do zrobienia
 * Komponent ChangeParameters
-    * [x] ~~Przycisk Reset do resetowania sliderów, inputów, wszystkiego [PAT]~~
-    * [x] ~~Na dwukrotne kliknięcie nazwy efektu (np 'saturation'), ma się wrócić domyślna wartość (0, itp) [PAT]~~
-    * [x] ~~Gdy wczytujemy nowy obrazek, trzeba zrobić reset suwków [PAT]~~
     * [x] ~~Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty [KKM]~~
     * [x] ~~Zablokowanie przycisków do momentu, gdy nie ma wczytanego obrazka (inputów, sliderów). [PAT]~~
     * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas [PPM]
-    * [x] ~~Odwracanie kolorów (inversion) - link ten sam co wyzej [PPM]~~
-    * [x] ~~Efekt winiety zamiast Sharpness (zmienić nazwę i zrobić efekt winiety) - http://jsfiddle.net/W8Ywp/682/ [PAT]~~
-    * [x] ~~Przyciemniane (nie rozjaśniane) przyciski wstecz~~
     * [ ] Przy małych obrazkach canvas ma być ładny [KKM]
     * [ ] Przycisk 'Save as *. jpg' [KKM]
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
@@ -39,10 +33,6 @@ _handleImageChange(e) {
 ```
 
 * Komponent Filters
-    * [x] ~~Nazwa filtra na górnym pasku [KKM]~~
-    * [x] ~~Wczytanie obrazka na Canvas [KKM]~~
-    * [x] ~~Podgląd obrazka ma się wyświetlać domyślnie tak, by się mieścił na ekranie. [KKM]~~
-    * [x] ~~Pobieranie obrazka z nałożonymi filtrami [KKM]~~
     * [ ] W widoku pełnego podglądu obrazka, po kliknięciu kliknięciu na przycisk, obrazek ma się wyświetlić 1:1. Powtórne kliknięcie na przycisk z powrotem wyświetla obrazek mieszczący się na ekranie
 
 
