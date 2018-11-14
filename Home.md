@@ -32,6 +32,7 @@ _handleImageChange(e) {
 ```
 
 * [ ] przycisk 'Reset' nie uwzględnia kontrolki odwracania kolorów ('invert color'). Wczytywanie nowego obrazka też nie resetuje tej kontrolki
+* [ ] gdy zmieni się jakiś slider, trzeba dać efekt ładowania - to jest do pomyślenia jak by miało to wyglądać i działać
 * [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
 
