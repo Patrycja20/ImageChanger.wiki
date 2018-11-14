@@ -8,7 +8,7 @@
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
     * [ ] Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu) [KKM]
     * [ ] 3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]
-    * [ ] Dodanie blur z opacity do div-a z komponentem Parameters
+    * [ ] Dodanie blur z opacity do div-a z komponentem Parameters, gdy są zablokowane [PAT]
     * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM]
     * [ ] Dodać `this.props.setIsLoaded(false);` do funkcji 
 
