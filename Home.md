@@ -11,7 +11,6 @@
     * [ ] Dodanie blur z opacity do div-a z komponentem Parameters, gdy są zablokowane [PAT]
     * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM]
     * [ ] Dodać `this.props.setIsLoaded(false);` do funkcji 
-    * [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
 ```javascript
 _handleImageChange(e) {
@@ -32,9 +31,15 @@ _handleImageChange(e) {
     reader.readAsDataURL(file);
   }
 ```
+    * [ ] (na koniec) Zrobić screeny oraz opisać moduł
+
 
 * Komponent Filters
     * [ ] W widoku pełnego podglądu obrazka, po kliknięciu kliknięciu na przycisk, obrazek ma się wyświetlić 1:1. Powtórne kliknięcie na przycisk z powrotem wyświetla obrazek mieszczący się na ekranie
+    * [ ] (na koniec) Zrobić screeny oraz opisać moduł
+
+* Ogólnie, cały projekt
+    * [ ] Opisać cały projekt (ogólny opis), opisać użyte technologie oraz opisać sposób instalacji
 
 
 
