@@ -11,6 +11,7 @@
     * [ ] Dodanie blur z opacity do div-a z komponentem Parameters, gdy są zablokowane [PAT]
     * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM]
     * [ ] Dodać `this.props.setIsLoaded(false);` do funkcji 
+    * [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
 ```javascript
 _handleImageChange(e) {
