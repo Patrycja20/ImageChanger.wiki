@@ -11,7 +11,6 @@
     * [ ] Dodanie blur z opacity do div-a z komponentem Parameters, gdy są zablokowane [PAT]
     * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM]
     * [ ] Dodać `this.props.setIsLoaded(false);` do funkcji 
-
 ```javascript
 _handleImageChange(e) {
     e.preventDefault();
@@ -32,8 +31,8 @@ _handleImageChange(e) {
   }
 ```
 
-    * [ ] przycisk 'Reset' nie uwzględnia kontrolki odwracania kolorów ('invert color'). Wczytywanie nowego obrazka też nie resetuje tej kontrolki
-    * [ ] (na koniec) Zrobić screeny oraz opisać moduł
+* [ ] przycisk 'Reset' nie uwzględnia kontrolki odwracania kolorów ('invert color'). Wczytywanie nowego obrazka też nie resetuje tej kontrolki
+* [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
 
 * Komponent Filters
