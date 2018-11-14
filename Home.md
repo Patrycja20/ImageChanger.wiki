@@ -10,26 +10,7 @@
     * [ ] 3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]
     * [ ] Dodanie blur z opacity do div-a z komponentem Parameters, gdy są zablokowane [PAT]
     * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM]
-    * [ ] Dodać `this.props.setIsLoaded(false);` do funkcji 
-```javascript
-_handleImageChange(e) {
-    e.preventDefault();
-    **this.props.setIsLoaded(false);**
-    let reader = new FileReader();
-    let file = e.target.files[0];
-    this.getImageSize(file);
-    this.props.resetParameters();
-    
-    reader.onloadend = () => {
-      this.props.setIsLoaded(true);
-      this.setState({
-        file: file,
-        imageViewUrl: reader.result
-      });
-    }
-    reader.readAsDataURL(file);
-  }
-```
+    * [x] ~~Dodać `this.props.setIsLoaded(false);` do funkcji _handleImageChange(e) [PAT]~~
 
 * [ ] przycisk 'Reset' nie uwzględnia kontrolki odwracania kolorów ('invert color'). Wczytywanie nowego obrazka też nie resetuje tej kontrolki
 * [ ] gdy zmieni się jakiś slider, trzeba dać efekt ładowania - to jest do pomyślenia jak by miało to wyglądać i działać
