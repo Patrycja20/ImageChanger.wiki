@@ -31,6 +31,7 @@ _handleImageChange(e) {
     reader.readAsDataURL(file);
   }
 ```
+
     * [ ] przycisk 'Reset' nie uwzględnia kontrolki odwracania kolorów ('invert color'). Wczytywanie nowego obrazka też nie resetuje tej kontrolki
     * [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
