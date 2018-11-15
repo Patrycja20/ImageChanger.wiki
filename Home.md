@@ -1,17 +1,12 @@
 ## Do zrobienia
 * Komponent ChangeParameters
-    * [x] ~~Optymalizacja -> 1 krok - pętla do danego efektu ma się wykonać tylko wtedy, gdy został on zmieniony. 2 krok -> jedna pętla na wszystkie efekty [KKM]~~
-    * [x] ~~Zablokowanie przycisków do momentu, gdy nie ma wczytanego obrazka (inputów, sliderów). [PAT]~~
     * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas [PPM]
     * [ ] Przy małych obrazkach canvas ma być ładny [KKM]
     * [ ] Przycisk 'Save as *. jpg' [KKM]
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
     * [ ] Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu) [KKM]
     * [ ] 3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]
-    * [x] ~~Dodanie blur z opacity do div-a z komponentem Parameters, gdy są zablokowane [PAT]~~
     * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM]
-    * [x] ~~Dodać `this.props.setIsLoaded(false);` do funkcji _handleImageChange(e) [PAT]~~
-    * [x] ~~przycisk 'Reset' nie uwzględnia kontrolki odwracania kolorów ('invert color'). Wczytywanie nowego obrazka też nie resetuje tej kontrolki~~
     * [ ] gdy zmieni się jakiś slider, trzeba dać efekt ładowania - to jest do pomyślenia jak by miało to wyglądać i działać
     * [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
