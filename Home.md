@@ -5,9 +5,9 @@
     * [ ] Przycisk 'Save as *. jpg' [KKM]
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
     * [ ] Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu) [KKM]
-    * [ ] 3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]
+    * [x] ~~3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]~~
     * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM]
-    * [ ] gdy zmieni się jakiś slider, trzeba dać efekt ładowania - to jest do pomyślenia jak by miało to wyglądać i działać
+    * [ ] gdy zmieni się jakiś slider, trzeba dać efekt ładowania - to jest do pomyślenia jak by miało to wyglądać i działać [KKM]
     * [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
 
