@@ -6,7 +6,7 @@
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
     * [x] ~~Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu) [KKM]~~
     * [x] ~~3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]~~
-    * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM] - jest to po części zrobione, zostawiłbym to jak jest teraz. Rozwiązanie tego w taki sposób, by wypełniał ekran w 100% jest trochę trickowe (trzeba by wyliczać rozmiar diva w react na podstawie rozmiarów ekranu)
+    * [ ] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM] - jest to po części zrobione, zostawiłbym to jak jest teraz. Rozwiązanie tego w taki sposób, by wypełniał ekran w 100% jest trochę trickowe (trzeba by wyliczać rozmiar diva w react na podstawie rozmiarów ekranu), więc gra na razie nie jest warta świeczki.
     * [ ] gdy zmieni się jakiś slider, trzeba dać efekt ładowania - to jest do pomyślenia jak by miało to wyglądać i działać [KKM] - przez to, że obliczanie dzieje się w `componentDidUpdate`, nie można tego tak łatwo zrobić. Kod mam w stashu
     * [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
