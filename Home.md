@@ -2,7 +2,7 @@
 * Komponent ChangeParameters
     * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas [PPM]
     * [x] ~~Przy małych obrazkach canvas ma być ładny [KKM]~~
-    * [ ] Przycisk 'Save as *. jpg' [KKM]
+    * [x] Przycisk 'Save as *. jpg' [KKM]
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
     * [ ] Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu) [KKM]
     * [x] ~~3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]~~
