@@ -1,6 +1,8 @@
 # Filters
-Drugi moduł nakłada na obrazki filtry (Filters). Wykorzystuje atrybut _filter_ z CSS3 oraz _Canvasa_. Wielkość modułu to 450 linii kodu.
+Drugi moduł nakłada na obrazki filtry (Filters). Wykorzystuje atrybut _filter_ z CSS3 oraz _Canvasa_. Wielkość modułu to 450 linii kodu. 
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/filters01.png)
+
+Na górnym pasku mamy możliwość wybrania zdjęcia, które później po nałożeniu filtrów jest przedstawiane w galerii na głównej części strony. Nad każdym zdjęciem w galerii mamy nazwę użytego filtra. Po kliknięciu na zdjęcie możemy zobaczyć jego powiększoną wersję, a na górnym pasku mamy możliwość zapisania go do pliku *.jpg w oryginalnych rozmiarach.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/filters02.png)
