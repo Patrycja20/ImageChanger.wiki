@@ -8,13 +8,22 @@ Po lewej stronie widzimy wyszarzone kontrolki do modyfikacji parametrów obrazka
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters02.png)
 
-Po załadowaniu zdjęcia, _Canvas_ zmienia swoje proporcje by się do niego dostosować, a wszystkie kontrolki stają się aktywne. U góry wyświetla się rozmiar zdjęcia. Rozmiar zdjęcia nie powinien przekraczać 5 Mpix, ponieważ na dużych obrazkach operacje (obliczenia) wykonują się dłużej. Podczas próby załadowania dużego obrazka, wyświetla się ostrzeżenie o wolniejszym działaniu skryptu. Na górnym pasku pojawia się przycisk umożliwiający zapis zdjęcia po modyfikacjach.
+Po załadowaniu zdjęcia, _Canvas_ zmienia swoje proporcje by się do niego dostosować, a wszystkie kontrolki stają się aktywne. Na górnym pasku strony pojawia się przycisk umożliwiający zapis zdjęcia po modyfikacjach do pliku `*.jpg`. Obok nazwy aktualnie wybranego pliku wyświetla się jego rozmiar. Rozmiar zdjęcia nie powinien przekraczać 5 Mpix, ponieważ na dużych obrazkach operacje (obliczenia) wykonują się dłużej. Podczas próby załadowania dużego obrazka, wyświetla się ostrzeżenie o wolniejszym działaniu skryptu.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters03.png)
 
-
+Kontrolki zostały podzielone na 3 sekcje - pierwsza z nich zawiera checkbox-y -> `r` , `g` i `b`, które domyślnie są zaznaczone.
+Odznaczenie checkbox-a powoduje usunięcie wybranej warstwy koloru ze zdjęcia, w powyższym screenie została usunięta warstwa `b`.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters04.png)
+
+Druga sekcja zawiera inputy typu 'range' określające zakres zmian parametrów zdjęcia:
+- `brightness`
+- `contrast`
+- `saturation`
+- `vignetting`
+- `numberOfShades`
+Na screenie widzimy wartości tych inputów oraz efekt zmian na zdjęciu.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters05.png)
 
