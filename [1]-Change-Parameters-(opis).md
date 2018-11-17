@@ -1,6 +1,6 @@
 # Change Parameters 
 
-Wielkość modułu to 800 linii kodu.
+Pierwszym modułem jest edytor obrazów, umożliwiający zmianę różnych parametrów (Change Parameters). Całość zbudowana jest w oparciu o _Canvas_ z HTML5. Wielkość modułu to 800 linii kodu.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters01.png)
 
