@@ -61,9 +61,18 @@ Gdy użytkownik zmieni jakąkolwiek kontrolkę, jest wysyłana akcja zmieniając
   b = P + (b - P) * value;
 ``` 
 
-- `Vignetting` -
-- `Number Of Shades` -
-- `Black and White` -
+- `Vignetting` - Winieta jest dodawana poprzez narysowanie dwóch kół. Środek pierwszego znajduje się w środku załadowanego obrazka, rozciągającego się do wierzchołków. Pierwsze koło ma czarny kolor z `alfa = 80%`. Drugie koło rozpościera się do wartości z filtra, odpowiednio przemnożonej przez współczynnik. Drugie koło jest w całości przeźroczyste.
+
+- `Number Of Shades` - 8-bitowy zakres jest dzielony przez wartość z kontrolki. Następnie obliczana jest średnia ze składowych pikseli RGB. Później kolor każdej składowej jest wyliczany ze wzoru `(averageValue / conversionFactor) + 0.5) * conversionFactor`.
+
+```javascript
+  conversionFactor = 255 / value;
+  averageValue = (r + g + b) / 3;
+  r = g = b = parseInt((averageValue / conversionFactor) + 0.5) * conversionFactor;
+```
+
+- `Black and White` - Składowe są wymnażana przez odpowiednie współczniki: `r = g = b = (r * 0.2126 + g * 0.7152 + b * 0.0722);`
+
 - `Inverted Color` -
 - `R`, `G`, `B` - 
 
