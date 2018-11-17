@@ -38,3 +38,16 @@ Przycisk `Reset` umożliwia przywrócenie wszystkich wartości do stanu domyśln
 Po wczytaniu obrazek ładowany jest na _Canvas_. W miedzy czasie odczytywana jest szerokość i wysokość. Następnie skrypt oczekuje na działania użytkownika.
 
 Gdy użytkownik zmieni jakąkolwiek kontrolkę, jest wysyłana akcja zmieniająca odpowiedni wycinek stanu aplikacji. Komponent z _canvasem_ nasłuchuje na jakąkolwiek zmianę, i reaguje dopiero wtedy, gdy użytkownik puści przycisk myszy. Wtedy są nakładane wszystkie zmiany. Dzieje się to w pętli, która iteruje po wszystkich pikselach obrazka. Tablica z pikselami ma postać `[r, g, b, alfa, r, g, b, alfa, r, g, b, alfa, ...]`. Dlatego indeks co iterację skacze w górę o cztery wartości. Pętla ta, oraz wszystkie obliczenia na pikselach są wykonywane w pliku `src/components/ChangeParameters/cpModifiers.js`. W pętli na każdy piksel są nakładane wszystkie efekty. Po każdej zmianie parametru przez użytkownika zmiany są nakładane na wejściowy obrazek od nowa. Skrypt też sprawdza, by żadna wartość składowej RGB nie wyszła poza zakres [0, 255]. Poszczególne efekty są robione następująco:
+
+- `Brightness`- do każdej składowej RGB jest dodawana (bądź odejmowana) wartość z kontrolki.
+- `Contrast` - wyliczany jest _współczynnik_, o który poźniej jest zmianiana każda składowa (`value` - wartość z kontrolki):
+
+```javascript
+  factor = (259 * (value + 255)) / (255 * (259 - value));
+  r = factor * (r - 128) + 128;
+  g = factor * (g - 128) + 128;
+  b = factor * (b - 128) + 128;
+````
+
+- `Saturation` - asd
+
