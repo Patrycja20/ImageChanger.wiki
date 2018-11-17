@@ -3,7 +3,7 @@ Drugi moduł nakłada na obrazki filtry (Filters). Wykorzystuje atrybut _filter_
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/filters01.png)
 
-Na górnym pasku mamy możliwość wybrania zdjęcia, które później po nałożeniu filtrów jest przedstawiane w galerii na głównej części strony. Nad każdym zdjęciem w galerii mamy nazwę użytego filtra. Po kliknięciu na zdjęcie możemy zobaczyć jego powiększoną wersję, a na górnym pasku mamy możliwość zapisania go do pliku *.jpg w oryginalnych rozmiarach.
+Na górnym pasku mamy możliwość wybrania zdjęcia, które później, po nałożeniu filtrów, jest przedstawiane w galerii na głównej części strony. Nad każdym mamy nazwę użytego filtra. Po kliknięciu na zdjęcie, możemy zobaczyć jego powiększoną wersję. Na górnym pasku mamy przycisk, który umożliwia zapisanie go do pliku *.jpg. Zdjęcie zapisze się w pełnych rozmiarach.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/filters02.png)
 
