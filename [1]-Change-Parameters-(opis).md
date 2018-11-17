@@ -12,8 +12,8 @@ Po załadowaniu zdjęcia, _Canvas_ zmienia swoje proporcje by się do niego dost
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters03.png)
 
-Kontrolki zostały podzielone na 3 sekcje - pierwsza z nich zawiera checkbox-y -> `r` , `g` i `b`, które domyślnie są zaznaczone.
-Odznaczenie checkbox-a powoduje usunięcie wybranej warstwy koloru ze zdjęcia, w powyższym screenie została usunięta warstwa `b`.
+Kontrolki zostały podzielone na 3 sekcje - pierwsza z nich zawiera checkboxy -> `r` , `g` i `b`, które domyślnie są zaznaczone.
+Odznaczenie checkboxa powoduje usunięcie wybranej warstwy koloru ze zdjęcia, w powyższym screenie została usunięta warstwa `b`.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters04.png)
 
@@ -25,7 +25,13 @@ Druga sekcja zawiera inputy typu 'range' określające zakres zmian parametrów 
 - **`Vignetting`** - tworzy efekt winiety.
 - **`Number Of Shades`** - ilość odcieni szarości, które zostaną użyte na zdjęciu.
 
-Na screenie widzimy wartości tych inputów oraz efekt zmian na zdjęciu.
-
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters05.png)
+
+Ostatnia sekcja to dwa checkboxy:
+- **`Black And White`** - zamienia obrazek na odcienie szarości.
+- **`Inverted Colors`** - dokonuje odwórcenia barw.
+
+
+
+tutaj opis dzialania przeksztalcen - jak dziala duza petla, jak dziala zmiana poszczegolnych parametrow (wzory, itp)
 
