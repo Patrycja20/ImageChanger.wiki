@@ -11,7 +11,6 @@ Na samej górze okna znajdziemy pasek z narzędziami:
 2. Wybór koloru.
 3. Przełącznik trybu rysowania kształtów. Aktualnie będziemy rysować tylko kontury kształtów. Po zmianie trybu, kształty będą wypełniane kolorem.
 4. Czyszczenie płótna.
-
 Dalej mamy pięć trybów rysowania:
 
 5. Zwykły mazak(aktualnie wybrany).
