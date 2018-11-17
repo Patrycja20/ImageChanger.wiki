@@ -1,7 +1,5 @@
 # Filters
-Opis modulu filters
-
-Wielkość modułu to 450 linii kodu.
+Drugi moduł nakłada na obrazki filtry (Filters). Wykorzystuje atrybut _filter_ z CSS3 oraz _Canvasa_. Wielkość modułu to 450 linii kodu.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/filters01.png)
 
