@@ -27,11 +27,11 @@ Druga sekcja zawiera inputy typu 'range' określające zakres zmian parametrów 
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters05.png)
 
-Ostatnia sekcja to dwa checkboxy:
-- **`Black And White`** - zamienia obrazek na odcienie szarości.
-- **`Inverted Colors`** - dokonuje odwórcenia barw.
+Ostatnia sekcja to dwa checkboxy, których zaznaczenie:
+- **`Black And White`** - zamienia obrazek na czarno-biały.
+- **`Inverted Colors`** - dokonuje odwrócenia kolorów na zdjęciu.
 
-Mamy możliwość ustawienia domylnych wartości. Przycisk `Reset` ustawia wszystkie wartości na domyślne. Dwuklik na nazwę parametru ustawia jego domyślną wartość.
+Przycisk `Reset` umożliwia przywrócenie wszystkich wartości do stanu domyślnego. Mamy też możliwość resetowania pojedynczych kontrolek. Możemy to robić przez dwuklik na nazwę tej kontrolki.
 
 
 ### Technikalia
