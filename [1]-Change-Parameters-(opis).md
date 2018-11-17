@@ -49,5 +49,23 @@ Gdy użytkownik zmieni jakąkolwiek kontrolkę, jest wysyłana akcja zmieniając
   b = factor * (b - 128) + 128;
 ````
 
-- `Saturation` - asd
+- `Saturation` - wyliczany jest _współczynnik_, który jest odpowiednio dodawany i odejmowany od składowej (przemnożywszy wcześniej przez `value`, czyli wartość z kontrolki):
+
+```javascript
+  const Pr = 0.299;
+  const Pg = 0.587;
+  const Pb = 0.114;
+  const P = Math.sqrt((r) * (r) * Pr + (g) * (g) * Pg + (b) * (b) * Pb);
+  r = P + (r - P) * value;
+  g = P + (g - P) * value;
+  b = P + (b - P) * value;
+``` 
+
+- `Vignetting` -
+- `Number Of Shades` -
+- `Black and White` -
+- `Inverted Color` -
+- `R`, `G`, `B` - 
+
+Pozniej ze zmienionych pikseli powstaje obrazek, ktory ladowany jest z powrotem na _canvas_ i wyświetlany
 
