@@ -18,11 +18,12 @@ Odznaczenie checkbox-a powoduje usunięcie wybranej warstwy koloru ze zdjęcia, 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters04.png)
 
 Druga sekcja zawiera inputy typu 'range' określające zakres zmian parametrów zdjęcia:
-- `brightness` - umożliwia zmianę jasności
-- `contrast` - umożliwia podbicie albo obniżenie kontrastu
-- `saturation` - zmiana nasycenia barw
-- `vignetting` - tworzy efekt winiety
-- `numberOfShades` - ilość odcieni szarości, które zostaną użyte na zdjęciu
+
+- **`Brightness`** - umożliwia zmianę jasności.
+- **`Contrast`** - podbija albo obniża kontrast.
+- **`Saturation`** - zmiana nasycenia barw.
+- **`Vignetting`** - tworzy efekt winiety.
+- **`Number Of Shades`** - ilość odcieni szarości, które zostaną użyte na zdjęciu.
 
 Na screenie widzimy wartości tych inputów oraz efekt zmian na zdjęciu.
 
