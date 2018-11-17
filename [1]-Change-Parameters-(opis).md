@@ -31,7 +31,10 @@ Ostatnia sekcja to dwa checkboxy:
 - **`Black And White`** - zamienia obrazek na odcienie szarości.
 - **`Inverted Colors`** - dokonuje odwórcenia barw.
 
+Mamy możliwość ustawienia domylnych wartości. Przycisk `Reset` ustawia wszystkie wartości na domyślne. Dwuklik na nazwę parametru ustawia jego domyślną wartość.
 
+
+### Technikalia
 
 tutaj opis dzialania przeksztalcen - jak dziala duza petla, jak dziala zmiana poszczegolnych parametrow (wzory, itp)
 
