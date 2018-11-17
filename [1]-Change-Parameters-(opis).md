@@ -1,4 +1,4 @@
-# Change Parameters 
+## Change Parameters
 
 Pierwszym modułem jest edytor obrazów, umożliwiający zmianę różnych parametrów (Change Parameters). Całość zbudowana jest w oparciu o _Canvas_ z HTML5. Wielkość modułu to 800 linii kodu.
 
@@ -31,10 +31,10 @@ Ostatnia sekcja to dwa checkboxy, których zaznaczenie:
 - **`Black And White`** - zamienia obrazek na czarno-biały.
 - **`Inverted Colors`** - dokonuje odwrócenia kolorów na zdjęciu.
 
-Przycisk `Reset` umożliwia przywrócenie wszystkich wartości do stanu domyślnego. Mamy też możliwość resetowania pojedynczych kontrolek. Możemy to robić przez dwuklik na nazwę tej kontrolki.
-
+Przycisk `Reset` umożliwia przywrócenie wszystkich wartości do stanu domyślnego. Mamy też możliwość resetowania pojedynczych kontrolek. Możemy to robić przez dwuklik na nazwę kontrolki.
 
 ### Technikalia
 
-tutaj opis dzialania przeksztalcen - jak dziala duza petla, jak dziala zmiana poszczegolnych parametrow (wzory, itp)
+Po wczytaniu obrazek ładowany jest na _Canvas_. W miedzy czasie odczytywana jest szerokość i wysokość. Następnie skrypt oczekuje na działania użytkownika.
 
+Gdy użytkownik zmieni jakąkolwiek kontrolkę, jest wysyłana akcja zmieniająca odpowiedni wycinek stanu aplikacji. Komponent z _canvasem_ nasłuchuje na jakąkolwiek zmianę, i reaguje dopiero wtedy, gdy użytkownik puści przycisk myszy. Wtedy są nakładane wszystkie zmiany. Dzieje się to w pętli, która iteruje po wszystkich pikselach obrazka. Tablica z pikselami ma postać `[r, g, b, alfa, r, g, b, alfa, r, g, b, alfa, ...]`. 
