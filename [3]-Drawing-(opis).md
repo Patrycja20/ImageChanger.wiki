@@ -1,5 +1,5 @@
 ## Drawing
-Ostatnim modułem w aplikacji jest moduł rysowania (drawing). Całość zbudowana jest w oparciu o _Canvas_ z HTML5, który znajduje się w centralnej części okna. Wielkość całego modułu to 650 linii kodu.
+Ostatnim modułem w aplikacji jest moduł rysowania (drawing). Całość zbudowana jest w oparciu o _Canvas_ z HTML5, który znajduje się w centralnej części okna. Wielkość całego modułu to 800 linii kodu.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/drawing01.png)
 
