@@ -7,15 +7,18 @@ Na samej górze okna znajdziemy pasek z narzędziami:
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/drawing02.png)
 
-1. Kontrolka do wyboru grubości linii. Po prawej wyświetla się aktualnie wybrana wartość
+1. Kontrolka do wyboru grubości linii. Po prawej możemy podejrzeć aktualnie wybraną wartość.
 2. Wybór koloru.
 3. Przełącznik trybu rysowania kształtów. Aktualnie będziemy rysować tylko kontury kształtów. Po zmianie trybu, kształty będą wypełniane kolorem.
 4. Czyszczenie płótna.
-5. Pierwszy z trybów rysowania - mazak.
-6. Tryby rysowania kształtów: linia
-7. Prostokąt
-8. Okrąg
-9. Trójkąt prostokątny
+
+Dalej mamy pięć trybów rysowania:
+5. Zwykły mazak(aktualnie wybrany).
+6. Linia.
+7. Prostokąt.
+8. Okrąg.
+9. Trójkąt prostokątny.
+
 10. Przycisk umożliwiający zapisanie obrazka jako plik _*.jpg_.
 
 Rysowanie odbywa się w sposób intuicyjny. Wybieramy grubość linii, kolor oraz narzędzie. Następnie, trzymając wciśnięty LPM, przesuwamy kursorem myszy po płótnie (canvasie).
@@ -41,7 +44,7 @@ drawing: {
 ```
 Wyjaśnienia mogą wymagać dwa ostatnie rekordy. `canvasRef` przetrzymuje referencję (odwołanie) do _canvasa_. Natomiast flaga `isFill` jest ustawiana w zależności od przycisku _nr 3_ (patrz obrazek nr 2). Sama referencja do _canvasa_ jest ustawiana w komponencie `DrawingCanvas`, dzięki czemu mamy dostęp do niego z każdego miejsca w module. Wykorzystuje to przycisk _Save as *.jpg_, który odwołuje się do _canvasa_ i przetwarza go na obraz JPG oraz wyświetla okno pobierania pliku.
 
-Ostatnim komponentem (i najważniejszym) jest `DrawingCanvas`. To on wyświetla _canvas_ i przetwarza akcje myszki na odpowiednie kształty. Podczas montowania komponentu obliczane i ustawiane są marginesy (_paddings_), canvas jest wypełniany białym kolorem, ustawiane są domyślne wartości malowania (kolor, grubość kreski), oraz ustawiana jest referencja do canvasa w modelu. Informacje o kolorze, grubości i narzędziu są ustawiane za każdym razem, gdy zmieni się model.
+Ostatnim komponentem (i najważniejszym) jest `DrawingCanvas`. To on wyświetla _canvas_ i przetwarza akcje myszki na odpowiednie kształty. Podczas montowania komponentu są obliczane i ustawiane marginesy (_paddings_) i canvas jest wypełniany białym kolorem. Wartości malowania (kolor, grubość kreski) przyjmują domyślne wartości. Ustawiana jest także referencja do canvasa w modelu. Informacje o kolorze, grubości i narzędziu są ustalane za każdym razem, gdy zmieni się model.
 
 Samo rysowanie składa się z trzech etapów - kliknięcie, trzymanie oraz puszczenie lewego przycisku myszy. Na kliknięcie obliczana jest aktualna (relatywna) pozycja myszy nad _canvasem_. Informacja ta jest zapisywana do stanu komponentu. Zmienia się też flaga `mouseDown` na `true`. Na _canvasie_ przenosimy punkt początkowy ścieżki (_path_) do współrzędnych kliknięcia i rozpoczynamy rysowanie nowej ścieżki.
 
@@ -51,11 +54,4 @@ Rysowanie kształtów jest trochę bardziej skomplikowane. Na ich potrzeby zosta
 
 Algorytmy rysowania kształtów można znaleźć w pliku `drawingHelpers.js`. Rysowanie każdego kształtu jest w odpowiedniej metodzie, a za jej wywołanie odpowiada `switch`.
 
-_Reduxowe_ akcje znajdziemy w pliku `src/actions/index.js`. Stałe oraz `reducer` obsługujący te akcje znajdziemy w pliku `src/reducers/drawingReducer.js`
-
-Każdy komponent posiada własne style css. Znajdują się one w plikach nazwanych tak samo, jak komponent do którego one należą (rzecz jasna, są z rozszerzeniem `*.css`).
-
-
-
-
-
+_Reduxowe_ akcje znajdziemy w pliku `src/actions/index.js`. Stałe oraz `reducer` obsługujący te akcje znajdziemy w pliku `src/reducers/drawingReducer.js`.
