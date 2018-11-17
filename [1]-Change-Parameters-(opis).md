@@ -73,8 +73,9 @@ Gdy użytkownik zmieni jakąkolwiek kontrolkę, jest wysyłana akcja zmieniając
 
 - `Black and White` - Składowe są wymnażana przez odpowiednie współczniki: `r = g = b = (r * 0.2126 + g * 0.7152 + b * 0.0722);`
 
-- `Inverted Color` -
-- `R`, `G`, `B` - 
+- `Inverted Color` - Każda składowa RGB jest odejmowana od `255`.
 
-Pozniej ze zmienionych pikseli powstaje obrazek, ktory ladowany jest z powrotem na _canvas_ i wyświetlany
+- `R`, `G`, `B` - Gdy `checkbox` jest odznaczony, do wartości danej składowej jest przypisywane `0`.
+
+Po wszystkich przekształceniach z tablica pikseli jest rysowana na _canvasie_ jako obraz. Działanie skryptu zostaje zakończone i oczekuje on znowu na działania użytkownika
 
