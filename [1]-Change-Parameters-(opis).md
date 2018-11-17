@@ -4,10 +4,16 @@ Pierwszym modułem jest edytor obrazów, umożliwiający zmianę różnych param
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters01.png)
 
+Po lewej stronie widzimy wyszarzone kontrolki do modyfikacji parametrów obrazka. Po prawej jest przycisk umożliwiający załadowanie zdjęcia. Poniżej widzimy pusty _Canvas_, na który zdjęcie zostanie załadowane.
+
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters02.png)
+
+Po załadowaniu zdjęcia, _Canvas_ zmienia swoje proporcje by się do niego dostosować, a wszystkie kontrolki stają się aktywne. U góry wyświetla się rozmiar zdjęcia. Rozmiar zdjęcia nie powinien przekraczać 5 Mpix, ponieważ na dużych obrazkach operacje (obliczenia) wykonują się dłużej.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters03.png)
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters04.png)
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters05.png)
+
+Na koneic zdjecie mozna zapisac do pliku jpg odpowiednim przyciskiem
