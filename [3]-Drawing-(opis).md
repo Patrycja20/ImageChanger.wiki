@@ -13,6 +13,7 @@ Na samej górze okna znajdziemy pasek z narzędziami:
 4. Czyszczenie płótna.
 
 Dalej mamy pięć trybów rysowania:
+
 5. Zwykły mazak(aktualnie wybrany).
 6. Linia.
 7. Prostokąt.
