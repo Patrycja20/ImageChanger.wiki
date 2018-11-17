@@ -10,12 +10,13 @@ Na samej górze okna znajdziemy pasek z narzędziami:
 1. Kontrolka do wyboru grubości linii. Po prawej wyświetla się aktualnie wybrana wartość
 2. Wybór koloru.
 3. Przełącznik trybu rysowania kształtów. Aktualnie będziemy rysować tylko kontury kształtów. Po zmianie trybu, kształty będą wypełniane kolorem.
-4. Pierwszy z trybów rysowania - mazak.
-5. Tryby rysowania kształtów: linia
-6. Prostokąt
-7. Okrąg
-8. Trójkąt prostokątny
-9. Przycisk umożliwiający zapisanie obrazka jako plik _*.jpg_.
+4. Czyszczenie płótna.
+5. Pierwszy z trybów rysowania - mazak.
+6. Tryby rysowania kształtów: linia
+7. Prostokąt
+8. Okrąg
+9. Trójkąt prostokątny
+10. Przycisk umożliwiający zapisanie obrazka jako plik _*.jpg_.
 
 Rysowanie odbywa się w sposób intuicyjny. Wybieramy grubość linii, kolor oraz narzędzie. Następnie, trzymając wciśnięty LPM, przesuwamy kursorem myszy po płótnie (canvasie).
 
