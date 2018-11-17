@@ -8,7 +8,7 @@ Po lewej stronie widzimy wyszarzone kontrolki do modyfikacji parametrów obrazka
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters02.png)
 
-Po załadowaniu zdjęcia, _Canvas_ zmienia swoje proporcje by się do niego dostosować, a wszystkie kontrolki stają się aktywne. Na górnym pasku strony pojawia się przycisk umożliwiający zapis zdjęcia po modyfikacjach do pliku `*.jpg`. Obok nazwy aktualnie wybranego pliku wyświetla się jego rozmiar. Rozmiar zdjęcia nie powinien przekraczać 5 Mpix, ponieważ na dużych obrazkach operacje (obliczenia) wykonują się dłużej. Podczas próby załadowania dużego obrazka, wyświetla się ostrzeżenie o wolniejszym działaniu skryptu.
+Po załadowaniu zdjęcia, _Canvas_ zmienia swoje proporcje by się do niego dostosować, a wszystkie kontrolki stają się aktywne. Na górnym pasku strony pojawia się przycisk umożliwiający zapis zdjęcia po modyfikacjach do pliku `*.jpg`. Obok nazwy aktualnie wybranego pliku wyświetla się jego rozmiar, który nie powinien przekraczać 5 Mpix. Na tak dużych obrazkach operacje (obliczenia) wykonują się dłużej. Podczas próby załadowania dużego obrazka, wyświetla się ostrzeżenie o wolniejszym działaniu skryptu.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters03.png)
 
@@ -21,14 +21,14 @@ Druga sekcja zawiera inputy typu 'range' określające zakres zmian parametrów 
 
 - **`Brightness`** - umożliwia zmianę jasności.
 - **`Contrast`** - podbija albo obniża kontrast.
-- **`Saturation`** - zmiana nasycenia barw.
+- **`Saturation`** - zmienia nasycenie barw.
 - **`Vignetting`** - tworzy efekt winiety.
-- **`Number Of Shades`** - ilość odcieni szarości, które zostaną użyte na zdjęciu.
+- **`Number Of Shades`** - to ilość odcieni szarości, które zostaną użyte na zdjęciu.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters05.png)
 
 Ostatnia sekcja to dwa checkboxy, których zaznaczenie:
-- **`Black And White`** - zamienia obrazek na czarno-biały.
+- **`Black And White`** - zamienia zdjęcie na czarno-biały.
 - **`Inverted Colors`** - dokonuje odwrócenia kolorów na zdjęciu.
 
 Przycisk `Reset` umożliwia przywrócenie wszystkich wartości do stanu domyślnego. Mamy też możliwość resetowania pojedynczych kontrolek. Możemy to robić przez dwuklik na nazwę kontrolki.
@@ -40,7 +40,7 @@ Po wczytaniu obrazek ładowany jest na _Canvas_. W miedzy czasie odczytywana jes
 Gdy użytkownik zmieni jakąkolwiek kontrolkę, jest wysyłana akcja zmieniająca odpowiedni wycinek stanu aplikacji. Komponent z _canvasem_ nasłuchuje na jakąkolwiek zmianę, i reaguje dopiero wtedy, gdy użytkownik puści przycisk myszy. Wtedy są nakładane wszystkie zmiany. Dzieje się to w pętli, która iteruje po wszystkich pikselach obrazka. Tablica z pikselami ma postać `[r, g, b, alfa, r, g, b, alfa, r, g, b, alfa, ...]`. Dlatego indeks co iterację skacze w górę o cztery wartości. Pętla ta, oraz wszystkie obliczenia na pikselach są wykonywane w pliku `src/components/ChangeParameters/cpModifiers.js`. W pętli na każdy piksel są nakładane wszystkie efekty. Po każdej zmianie parametru przez użytkownika zmiany są nakładane na wejściowy obrazek od nowa. Skrypt też sprawdza, by żadna wartość składowej RGB nie wyszła poza zakres [0, 255]. Poszczególne efekty są robione następująco:
 
 - `Brightness`- do każdej składowej RGB jest dodawana (bądź odejmowana) wartość z kontrolki.
-- `Contrast` - wyliczany jest _współczynnik_, o który poźniej jest zmianiana każda składowa (`value` - wartość z kontrolki):
+- `Contrast` - wyliczany jest _współczynnik_, o który później jest zmieniana każda składowa (`value` - wartość z kontrolki):
 
 ```javascript
   factor = (259 * (value + 255)) / (255 * (259 - value));
@@ -71,7 +71,7 @@ Gdy użytkownik zmieni jakąkolwiek kontrolkę, jest wysyłana akcja zmieniając
   r = g = b = parseInt((averageValue / conversionFactor) + 0.5) * conversionFactor;
 ```
 
-- `Black and White` - Składowe są wymnażana przez odpowiednie współczniki: `r = g = b = (r * 0.2126 + g * 0.7152 + b * 0.0722);`
+- `Black and White` - Składowe są wymnażana przez odpowiednie współczynniki: `r = g = b = (r * 0.2126 + g * 0.7152 + b * 0.0722);`
 
 - `Inverted Color` - Każda składowa RGB jest odejmowana od `255`.
 
