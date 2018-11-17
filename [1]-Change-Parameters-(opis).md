@@ -8,9 +8,11 @@ Po lewej stronie widzimy wyszarzone kontrolki do modyfikacji parametrów obrazka
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters02.png)
 
-Po załadowaniu zdjęcia, _Canvas_ zmienia swoje proporcje by się do niego dostosować, a wszystkie kontrolki stają się aktywne. U góry wyświetla się rozmiar zdjęcia. Rozmiar zdjęcia nie powinien przekraczać 5 Mpix, ponieważ na dużych obrazkach operacje (obliczenia) wykonują się dłużej. Skrypt wyświetla ostrzeżenie, podczas próby załadowania dużego obrazka.
+Po załadowaniu zdjęcia, _Canvas_ zmienia swoje proporcje by się do niego dostosować, a wszystkie kontrolki stają się aktywne. U góry wyświetla się rozmiar zdjęcia. Rozmiar zdjęcia nie powinien przekraczać 5 Mpix, ponieważ na dużych obrazkach operacje (obliczenia) wykonują się dłużej. Podczas próby załadowania dużego obrazka, wyświetla się ostrzeżenie o wolniejszym działaniu skryptu. Na górnym pasku pojawia się przycisk umożliwiający zapis zdjęcia po modyfikacjach.
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters03.png)
+
+
 
 ![](https://raw.githubusercontent.com/Patrycja20/ImageChanger/master/screens/changeParameters04.png)
 
