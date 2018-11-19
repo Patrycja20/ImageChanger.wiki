@@ -1,10 +1,11 @@
 ## Do zrobienia
 * Poprawki po oddaniu
     * [ ] - Do dokumentacji dołączyć linki z opisem wzorów do jasnosci, kontrastu, itp, itp (do wszystkich 'zmieniaczy' w ChangeParameters)
-    * [ ] - Jeżeli umożliwiamy wczytanie innych formatów niż jpg (np. png), to warto dorobić obsługę kanału alfa.
-    * [ ] - Ale jeśli dorobimy obsługę alfa, to trzeba sprawdzić jak te wszystkie wzory działają (tzn by kolor nie rozlewał się na alfę)
-    * [ ] - można zamienić funkcję `truncate` by zamiast pilnować zakresu [0, 255], wartość 256 zamieniała na 0, 257 na 1, itd
-    * [ ] - obsługa ładowania innych plików niż graficzne - wywalać komunikat z informacją o złym pliku
+    * [ ] - dopisac do dokumentacji, dlaczego uzylismy reacta, reduxa, bootstrapa, js, canvasa, itrelelee [KKM]
+    * [ ] - Jeżeli umożliwiamy wczytanie innych formatów niż jpg (np. png), to warto dorobić obsługę kanału alfa. - na początku canvas musi być wypełniany białym kolorem [PAT]
+    * [ ] - Dopisac do dokumentacji, ze przetwarzanie dziala na jednym pikselu, wiec zadne niepotrzebne wartosci nie wejdą na piksele z kanałami alfa [PAT]
+    * [ ] - można zamienić funkcję `truncate` by zamiast pilnować zakresu [0, 255], wartość 256 zamieniała na 0, 257 na 1, itd - zrobimy to w formie checkboxa. jesli zaznaczony - to truncate przewija z 256 na 0 (daje dalej).  Pomyśleć nad fajną nazwą checkboxa [PAT]
+    * [ ] - obsługa ładowania innych plików niż graficzne - wywalać komunikat z informacją o złym pliku [KKM]
 
 * Komponent ChangeParameters
     * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas [PPM]
@@ -15,8 +16,6 @@
     * [ ] W widoku pełnego podglądu obrazka, po kliknięciu kliknięciu na przycisk, obrazek ma się wyświetlić 1:1. Powtórne kliknięcie na przycisk z powrotem wyświetla obrazek mieszczący się na ekranie
     * [ ] (na koniec) Zrobić screeny oraz opisać moduł
 
-* Ogólnie, cały projekt
-    * [ ] Opisać cały projekt (ogólny opis), opisać użyte technologie oraz opisać sposób instalacji
 
 
 
