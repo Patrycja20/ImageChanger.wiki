@@ -7,15 +7,8 @@
 
 * Komponent ChangeParameters
     * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas [PPM]
-    * [x] ~~Przy małych obrazkach canvas ma być ładny [KKM]~~
-    * [x] ~~Przycisk 'Save as *. jpg' [KKM]~~
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
-    * [x] ~~Wypisywanie obrazka (np 5 Mpix). Jeśli zdjęcie jest większe niż 5,5 Mpixa, to wyświetlamy gdzieś czerwony napis 'bla bla bla, jest to za duze i moze skrypt wolno działać' (po engliszu) [KKM]~~
-    * [x] ~~3 checkboxy z podpisami r g b, wyświetlają warstwy rgb [PAT]~~
-    * [x] Dopasowanie rozmiaru Canvas do ekranu w Parameters [KKM] - jest to po części zrobione, zostawiłbym to jak jest teraz. Rozwiązanie tego w taki sposób, by wypełniał ekran w 100% jest trochę trickowe (trzeba by wyliczać rozmiar diva w react na podstawie rozmiarów ekranu), więc gra na razie nie jest warta świeczki.
-    * [x] gdy zmieni się jakiś slider, trzeba dać efekt ładowania - to jest do pomyślenia jak by miało to wyglądać i działać [KKM] - przez to, że obliczanie dzieje się w `componentDidUpdate`, nie można tego tak łatwo zrobić. Zmiana store'a powoduje rerender i ponowne obliczenia. Kod mam w stashu.
-    * [ ] (na koniec) Zrobić screeny oraz opisać moduł
-
+    * [ ] W JS obliczamy rozmiary monitora i robimy tak, by canvas wypełniał go ładnie (tricky)
 
 * Komponent Filters
     * [ ] W widoku pełnego podglądu obrazka, po kliknięciu kliknięciu na przycisk, obrazek ma się wyświetlić 1:1. Powtórne kliknięcie na przycisk z powrotem wyświetla obrazek mieszczący się na ekranie
