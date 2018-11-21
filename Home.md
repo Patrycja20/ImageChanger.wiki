@@ -1,7 +1,7 @@
 ## Do zrobienia
 * Poprawki po oddaniu
-    * [ ] - Do dokumentacji dołączyć linki z opisem wzorów do jasnosci, kontrastu, itp, itp (do wszystkich 'zmieniaczy' w ChangeParameters) [KKM]
-    * [ ] - dopisac do dokumentacji, dlaczego uzylismy reacta, reduxa, bootstrapa, js, canvasa, itrelelee [KKM]
+    * [x] - ~~Do dokumentacji dołączyć linki z opisem wzorów do jasnosci, kontrastu, itp, itp (do wszystkich 'zmieniaczy' w ChangeParameters) [KKM]~~
+    * [x] - ~~dopisac do dokumentacji, dlaczego uzylismy reacta, reduxa, bootstrapa, js, canvasa, itrelelee [KKM]~~
     * [ ] - Jeżeli umożliwiamy wczytanie innych formatów niż jpg (np. png), to warto dorobić obsługę kanału alfa. - na początku canvas musi być wypełniany białym kolorem [PAT]
     * [ ] - Dopisac do dokumentacji, ze przetwarzanie dziala na jednym pikselu, wiec zadne niepotrzebne wartosci nie wejdą na piksele z kanałami alfa [PAT]
     * [ ] - można zamienić funkcję `truncate` by zamiast pilnować zakresu [0, 255], wartość 256 zamieniała na 0, 257 na 1, itd - zrobimy to w formie checkboxa. jesli zaznaczony - to truncate przewija z 256 na 0 (daje dalej). Zmieniamy na chwilke funkcje truncate, robimy screen (brzudki) do dokumentacji i piszemy w opisie (dokumentacji), ze takie cos jest ble i nie pasuje. [PAT]
