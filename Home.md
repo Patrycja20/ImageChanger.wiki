@@ -10,7 +10,7 @@
 * Komponent ChangeParameters
     * [ ] Odczytywanie koloru z piksela. Szukać tu: https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas [PPM]
     * [ ] Przycisk 'UNDO' przy końcu slidera - będzie on resetował stan (to samo co onDoubleClick)
-    * [ ] W JS obliczamy rozmiary monitora i robimy tak, by canvas wypełniał go ładnie (tricky) [KKM]
+    * [x] ~~W JS obliczamy rozmiary monitora i robimy tak, by canvas wypełniał go ładnie (tricky) [KKM]~~
 
 * Komponent Filters
     * [ ] W widoku pełnego podglądu obrazka, po kliknięciu kliknięciu na przycisk, obrazek ma się wyświetlić 1:1. Powtórne kliknięcie na przycisk z powrotem wyświetla obrazek mieszczący się na ekranie
